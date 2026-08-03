@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3A5A3F"/>
+      <stop offset="100%" style="stop-color:#2C4530"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 8C9 8 7 11 7 14C7 17 5 20 3 23C1 26 0 28 0 29C0 30 1 31 3 31C5 31 6 30 8 27C10 24 11 23 12 23C13 23 14 24 16 27C18 30 19 31 21 31C23 31 24 30 24 29C24 28 22 26 20 23C18 20 16 17 16 14C16 11 14 8 12 8Z" fill="url(#g1)"/>
+  <text x="32" y="20" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#1A1A1A" letter-spacing="-0.3">Cabinet</text>
+  <text x="32" y="38" font-family="Arial, sans-serif" font-size="12" font-weight="500" fill="#3A5A3F" letter-spacing="0.5">DENTAIRE</text>
+</svg>
